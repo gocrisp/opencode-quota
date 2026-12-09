@@ -1,3 +1,10 @@
+## Fork Details
+
+A fork of [slkiser/opencode-quota](https://github.com/slkiser/opencode-quota) with these changes:
+
+- Weekly bars get a workdays mark: even use over Monday to Friday ([slkiser#539](https://github.com/slkiser/opencode-quota/pull/539)).
+- Fewer Anthropic rate limits: OpenCode processes share provider checks, and Anthropic usage is checked at most every 5 minutes ([slkiser#557](https://github.com/slkiser/opencode-quota/pull/557), [slkiser#558](https://github.com/slkiser/opencode-quota/pull/558)).
+
 <p align="center">
   <a href="https://github.com/slkiser/opencode-quota">
     <picture>
